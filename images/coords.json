@@ -1,0 +1,18 @@
+{
+  "airport": {"lat": 22.149929, "lon": 113.589361, "src": "Nominatim OSM: 澳門國際機場"},
+  "tailei": {"lat": 22.152427, "lon": 113.555919, "src": "Nominatim OSM: 告利雅施利華街（35號店未單獨標出，用街道座標）"},
+  "lordstow": {"lat": 22.153585, "lon": 113.556974, "src": "Nominatim OSM: 官也街（9號店未單獨標出，用街道座標）"},
+  "oldday": {"lat": 22.153655, "lon": 113.556914, "src": "官也街街道座標微幅偏移，避免圖釘重疊；門牌8號未在OSM單獨標出"},
+  "sengcheong": {"lat": 22.153515, "lon": 113.557054, "src": "官也街街道座標微幅偏移；門牌28-30號未在OSM單獨標出"},
+  "serradura": {"lat": 22.153354, "lon": 113.555637, "src": "Nominatim OSM: 地堡街（舖位未單獨標出，用街道座標）"},
+  "grandview": {"lat": 22.157210, "lon": 113.551944, "src": "Nominatim OSM: 君怡酒店 柯維納馬路100-142"},
+  "broadway": {"lat": 22.145408, "lon": 113.551828, "src": "Nominatim OSM: 百老匯酒店"},
+  "parisian": {"lat": 22.143632, "lon": 113.561681, "src": "Nominatim OSM: 澳門巴黎人"},
+  "venetian": {"lat": 22.148200, "lon": 113.560472, "src": "Nominatim OSM: 澳門威尼斯人酒店"},
+  "londoner": {"lat": 22.145812, "lon": 113.565336, "src": "Nominatim OSM: 澳門倫敦人"},
+  "wynn": {"lat": 22.148099, "lon": 113.571403, "src": "Nominatim OSM: 永利皇宮"},
+  "margaret": {"lat": 22.191688, "lon": 113.541843, "src": "Nominatim OSM: 馬統領圍／金利來大廈（金來大廈）"},
+  "senado": {"lat": 22.193827, "lon": 113.539990, "src": "Nominatim OSM: 議事亭前地"},
+  "cathedral": {"lat": 22.193480, "lon": 113.541543, "src": "Nominatim OSM: 主教座堂（大堂）"},
+  "ruins": {"lat": 22.197522, "lon": 113.541258, "src": "Nominatim OSM: 聖保祿學院天主之母教堂遺址／大三巴"}
+}

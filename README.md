@@ -4,5 +4,5 @@
 
 此站設有 `noindex`，只給自己看。機票與住宿都尚未預訂，頁上數字是出發當天查到的參考價。
 
-- Render：部署後會提供網址
+- 網站：https://macau-trip-2026-ewwb.onrender.com
 - GitHub Pages 鏡像：https://fso870109.github.io/macau-trip-2026/
